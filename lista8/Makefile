@@ -17,7 +17,8 @@ DATA  ?= $(TRACE:.trace=.data.trace)
 TARGETS= \
 	multm_main.out \
 	lru_main.out \
-	lru_random_main.out
+	lru_random_main.out \
+	mantaining_a_list_main.out
 
 %.out: %.c
 	$(CC) $< -o $@ $(CFLAGS)
@@ -29,6 +30,9 @@ lru_main.out: lru_main.c cache_lru.c cache_lru.h cache.h
 
 lru_random_main.out: lru_random_main.c cache_lru.c cache_lru.h cache_random.c cache_random.h cache.h
 	$(CC) lru_random_main.c cache_lru.c cache_random.c -o $@ $(CFLAGS)
+
+mantaining_a_list_main.out: mantaining_a_list_main.c dllist.h
+	$(CC) mantaining_a_list_main.c -o $@ $(CFLAGS)
 
 # extrai o traco de memoria com o lackey do valgrind e recorta a regiao
 # delimitada por VALGRIND_PRINTF("TRACE_BEGIN") / VALGRIND_PRINTF("TRACE_END")
