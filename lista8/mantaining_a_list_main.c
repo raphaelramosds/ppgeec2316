@@ -57,6 +57,7 @@ static void simulacao(int n, int m, int ciclic)
 {
     int *keys = (int *)malloc((size_t)m * sizeof(int));
     for (int i = 0; i < m; i++)
+        // lista de chaves em sequencia com os proprios indices 1..m
         keys[i] = i + 1;
     DllList *l = dll_init(keys, m);
 

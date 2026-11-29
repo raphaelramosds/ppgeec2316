@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1423" height="590" viewBox="0 0 1423 590">
+<rect x="0" y="0" width="1423" height="590" fill="#ffffff"/>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker>
+</defs>
+<text x="59" y="237" font-size="20" fill="#1f2937" text-anchor="end" font-family="sans-serif" font-style="italic">S</text>
+<rect x="75" y="208.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="103.0" y="238" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">3</text>
+<text x="103.0" y="198.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">0</text>
+<rect x="131" y="208.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="159.0" y="238" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">7</text>
+<text x="159.0" y="198.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">1</text>
+<rect x="187" y="208.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="215.0" y="238" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">3</text>
+<text x="215.0" y="198.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">2</text>
+<rect x="243" y="208.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="271.0" y="238" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">9</text>
+<text x="271.0" y="198.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">3</text>
+<path d="M75,260.0 Q75,267.0 85,267.0 L177.0,267.0 Q187.0,267.0 187.0,274.0 Q187.0,267.0 197.0,267.0 L289,267.0 Q299,267.0 299,260.0" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="187.0" y="296.0" font-size="18" fill="#1f2937" text-anchor="middle" font-family="sans-serif">n = 4 requisições</text>
+<rect x="75" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="105" y="73.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="153" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="129.0" y="103" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">1</text>
+<rect x="225" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="255" y="73.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="303" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="279.0" y="103" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">2</text>
+<rect x="375" y="73.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="405" y="73.0" width="48" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="453" y="73.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<text x="429.0" y="103" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">3</text>
+<rect x="525" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="555" y="73.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="603" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="579.0" y="103" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">4</text>
+<rect x="675" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="705" y="73.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="753" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="729.0" y="103" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">5</text>
+<rect x="825" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="855" y="73.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="903" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="879.0" y="103" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">6</text>
+<rect x="975" y="73.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1005" y="73.0" width="48" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1053" y="73.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<text x="1029.0" y="103" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">7</text>
+<rect x="1125" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1155" y="73.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1203" y="73.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="1179.0" y="103" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">8</text>
+<rect x="1275" y="73.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1305" y="73.0" width="48" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1353" y="73.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<text x="1329.0" y="103" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">9</text>
+<line x1="80" y1="111.0" x2="100" y2="79.0" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="1358" y1="111.0" x2="1378" y2="79.0" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="168.0" cy="86" r="3.5" fill="#1f2937"/>
+<line x1="168.0" y1="86" x2="225" y2="86" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="240.0" cy="104" r="3.5" fill="#1f2937"/>
+<line x1="240.0" y1="104" x2="183" y2="104" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="318.0" cy="86" r="3.5" fill="#1f2937"/>
+<line x1="318.0" y1="86" x2="375" y2="86" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="390.0" cy="104" r="3.5" fill="#1f2937"/>
+<line x1="390.0" y1="104" x2="333" y2="104" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="468.0" cy="86" r="3.5" fill="#1f2937"/>
+<line x1="468.0" y1="86" x2="525" y2="86" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="540.0" cy="104" r="3.5" fill="#1f2937"/>
+<line x1="540.0" y1="104" x2="483" y2="104" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="618.0" cy="86" r="3.5" fill="#1f2937"/>
+<line x1="618.0" y1="86" x2="675" y2="86" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="690.0" cy="104" r="3.5" fill="#1f2937"/>
+<line x1="690.0" y1="104" x2="633" y2="104" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="768.0" cy="86" r="3.5" fill="#1f2937"/>
+<line x1="768.0" y1="86" x2="825" y2="86" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="840.0" cy="104" r="3.5" fill="#1f2937"/>
+<line x1="840.0" y1="104" x2="783" y2="104" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="918.0" cy="86" r="3.5" fill="#1f2937"/>
+<line x1="918.0" y1="86" x2="975" y2="86" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="990.0" cy="104" r="3.5" fill="#1f2937"/>
+<line x1="990.0" y1="104" x2="933" y2="104" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="1068.0" cy="86" r="3.5" fill="#1f2937"/>
+<line x1="1068.0" y1="86" x2="1125" y2="86" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="1140.0" cy="104" r="3.5" fill="#1f2937"/>
+<line x1="1140.0" y1="104" x2="1083" y2="104" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="1218.0" cy="86" r="3.5" fill="#1f2937"/>
+<line x1="1218.0" y1="86" x2="1275" y2="86" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="1290.0" cy="104" r="3.5" fill="#1f2937"/>
+<line x1="1290.0" y1="104" x2="1233" y2="104" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<text x="59" y="102" font-size="20" fill="#1f2937" text-anchor="end" font-family="sans-serif" font-style="italic">L</text>
+<path d="M75,65.0 Q75,58.0 85,58.0 L719.0,58.0 Q729.0,58.0 729.0,51.0 Q729.0,58.0 739.0,58.0 L1373,58.0 Q1383,58.0 1383,65.0" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="729.0" y="41.0" font-size="18" fill="#1f2937" text-anchor="middle" font-family="sans-serif">m = 9 chaves</text>
+<text x="59" y="377" font-size="20" fill="#1f2937" text-anchor="end" font-family="sans-serif" font-style="italic">freq</text>
+<rect x="75" y="348.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="103.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">0</text>
+<text x="103.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">0</text>
+<rect x="131" y="348.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="159.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">0</text>
+<text x="159.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">1</text>
+<rect x="187" y="348.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="215.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">0</text>
+<text x="215.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">2</text>
+<rect x="243" y="348.0" width="56" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<text x="271.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">2</text>
+<text x="271.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">3</text>
+<rect x="299" y="348.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="327.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">0</text>
+<text x="327.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">4</text>
+<rect x="355" y="348.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="383.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">0</text>
+<text x="383.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">5</text>
+<rect x="411" y="348.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="439.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">0</text>
+<text x="439.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">6</text>
+<rect x="467" y="348.0" width="56" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<text x="495.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">1</text>
+<text x="495.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">7</text>
+<rect x="523" y="348.0" width="56" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="551.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">0</text>
+<text x="551.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">8</text>
+<rect x="579" y="348.0" width="56" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<text x="607.0" y="378" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">1</text>
+<text x="607.0" y="338.0" font-size="14" fill="#1f2937" text-anchor="middle" font-family="sans-serif">9</text>
+<path d="M131,400.0 Q131,407.0 141,407.0 L373.0,407.0 Q383.0,407.0 383.0,414.0 Q383.0,407.0 393.0,407.0 L625,407.0 Q635,407.0 635,400.0" fill="none" stroke="#1f2937" stroke-width="1.4"/>
+<text x="383.0" y="436.0" font-size="18" fill="#1f2937" text-anchor="middle" font-family="sans-serif">m = 9 chaves (índice 0 não usado)</text>
+<rect x="75" y="518.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="105" y="518.0" width="48" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="153" y="518.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<text x="129.0" y="548" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">3</text>
+<rect x="225" y="518.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="255" y="518.0" width="48" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="303" y="518.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<text x="279.0" y="548" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">7</text>
+<rect x="375" y="518.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="405" y="518.0" width="48" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="453" y="518.0" width="30" height="44" fill="#80d7f7" stroke="#4b5563" stroke-width="1.4"/>
+<text x="429.0" y="548" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">9</text>
+<rect x="525" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="555" y="518.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="603" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="579.0" y="548" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">1</text>
+<rect x="675" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="705" y="518.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="753" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="729.0" y="548" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">2</text>
+<rect x="825" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="855" y="518.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="903" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="879.0" y="548" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">4</text>
+<rect x="975" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1005" y="518.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1053" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="1029.0" y="548" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">5</text>
+<rect x="1125" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1155" y="518.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1203" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="1179.0" y="548" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">6</text>
+<rect x="1275" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1305" y="518.0" width="48" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="1353" y="518.0" width="30" height="44" fill="#fde2b8" stroke="#4b5563" stroke-width="1.4"/>
+<text x="1329.0" y="548" font-size="22" fill="#1f2937" text-anchor="middle" font-family="sans-serif">8</text>
+<line x1="80" y1="556.0" x2="100" y2="524.0" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="1358" y1="556.0" x2="1378" y2="524.0" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="168.0" cy="531" r="3.5" fill="#1f2937"/>
+<line x1="168.0" y1="531" x2="225" y2="531" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="240.0" cy="549" r="3.5" fill="#1f2937"/>
+<line x1="240.0" y1="549" x2="183" y2="549" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="318.0" cy="531" r="3.5" fill="#1f2937"/>
+<line x1="318.0" y1="531" x2="375" y2="531" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="390.0" cy="549" r="3.5" fill="#1f2937"/>
+<line x1="390.0" y1="549" x2="333" y2="549" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="468.0" cy="531" r="3.5" fill="#1f2937"/>
+<line x1="468.0" y1="531" x2="525" y2="531" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="540.0" cy="549" r="3.5" fill="#1f2937"/>
+<line x1="540.0" y1="549" x2="483" y2="549" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="618.0" cy="531" r="3.5" fill="#1f2937"/>
+<line x1="618.0" y1="531" x2="675" y2="531" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="690.0" cy="549" r="3.5" fill="#1f2937"/>
+<line x1="690.0" y1="549" x2="633" y2="549" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="768.0" cy="531" r="3.5" fill="#1f2937"/>
+<line x1="768.0" y1="531" x2="825" y2="531" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="840.0" cy="549" r="3.5" fill="#1f2937"/>
+<line x1="840.0" y1="549" x2="783" y2="549" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="918.0" cy="531" r="3.5" fill="#1f2937"/>
+<line x1="918.0" y1="531" x2="975" y2="531" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="990.0" cy="549" r="3.5" fill="#1f2937"/>
+<line x1="990.0" y1="549" x2="933" y2="549" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="1068.0" cy="531" r="3.5" fill="#1f2937"/>
+<line x1="1068.0" y1="531" x2="1125" y2="531" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="1140.0" cy="549" r="3.5" fill="#1f2937"/>
+<line x1="1140.0" y1="549" x2="1083" y2="549" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="1218.0" cy="531" r="3.5" fill="#1f2937"/>
+<line x1="1218.0" y1="531" x2="1275" y2="531" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<circle cx="1290.0" cy="549" r="3.5" fill="#1f2937"/>
+<line x1="1290.0" y1="549" x2="1233" y2="549" stroke="#1f2937" stroke-width="1.6" marker-end="url(#seta)"/>
+<text x="59" y="547" font-size="20" fill="#1f2937" text-anchor="end" font-family="sans-serif" font-style="italic">L</text>
+<text x="729.0" y="500.0" font-size="18" fill="#1f2937" text-anchor="middle" font-family="sans-serif">L ordenada por freq decrescente</text>
+</svg>
