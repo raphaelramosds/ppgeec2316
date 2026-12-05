@@ -11,14 +11,12 @@ int main() {
 
     // max c = c1*x1 + c2*x2 + ... + cn*xn
     // s.a. Ax <= b
-    // dimensoes reais sao definidas em Tableau_ParseConfig
     Matriz A(0, 0), b(0, 0), c(0, 0);
 
     if (!Tableau_ParseConfig("tableau.cfg", m, n, A, b, c))
         return 1;
 
     // numero de linhas e de colunas do tableau
-    // preenchidos em Tableau_Build
     int mt, nt;
 
     // T: tableau

@@ -13,7 +13,9 @@ class Matriz {
     double operator()(int i, int j) const { return data[i * C + j]; }
 };
 
+
 // Interpreta o arquivo de coeficientes no formato:
+//
 // m
 // n
 // c0  c1  ... cn
@@ -22,14 +24,17 @@ class Matriz {
 // ...
 // am0 am1 ... amn bm
 // EOF
+//
+// que descreve o problema de programacao linear na forma padrao:
+//
+// max c = c1*x1 + c2*x2 + ... + cn*xn
+// s.a. Ax <= b
 bool Tableau_ParseConfig(const std::string& arquivo, int& m, int& n,
                          Matriz& A, Matriz& b, Matriz& c);
 
 
-// Monta o tableau inicial T, de dimensao (m + 1) x (m + n + 1), e preenche base com as variaveis de folga
-// mt e nt recebem o numero de linhas e de colunas do tableau
-// max c = c1*x1 + c2*x2 + ... + cn*xn
-// s.a. Ax <= b
+// Constroi o tableau inicial T do problema de programacao linear na forma padrao
+// Retorna: matriz do tableau, a base com as variaveis de folga e as dimensoes (mt, nt) do tableau
 Matriz Tableau_Build(const Matriz& A, const Matriz& b, const Matriz& c,
                      int m, int n, int& mt, int& nt, std::vector<int>& base);
 
