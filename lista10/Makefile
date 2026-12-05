@@ -10,6 +10,9 @@ TARGETS= \
 
 all: $(TARGETS)
 
+tableau_main.out: tableau_main.cpp tableau.cpp tableau.hpp
+	$(CXX) tableau_main.cpp tableau.cpp -o $@ $(CXXFLAGS)
+
 clean:
 	rm -f $(TARGETS)
 
