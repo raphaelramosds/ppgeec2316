@@ -11,7 +11,7 @@ int main() {
 
     // max c = c1*x1 + c2*x2 + ... + cn*xn
     // s.a. Ax <= b
-    Matriz A(0, 0), b(0, 0), c(0, 0);
+    Matriz A, b, c;
 
     if (!Tableau_ParseConfig("tableau.cfg", m, n, A, b, c))
         return 1;
