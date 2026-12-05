@@ -10,3 +10,6 @@ test_hash_sondagem_colisoes
 *_main
 *_main_g*
 *.out
+*.trace
+*.raw.trace
+!*.data.trace
