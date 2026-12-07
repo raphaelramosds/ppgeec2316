@@ -3,12 +3,21 @@
 #include <iomanip>
 #include <iostream>
 
-bool Simplex_Solve(Matriz& T, int m, int nt, std::vector<int>& base) {
+// numero maximo de iteracoes do simplex
+const int SIMPLEX_MAX_ITER = 1000;
+
+SimplexStatus Simplex_Solve(Matriz& T, int m, int nt, std::vector<int>& base) {
     // tolerancia para comparacoes com zero
     const double eps = 1e-9;
 
-    // simplex
-    while (true) {
+    // base inicial (folgas) so eh viavel se b >= 0
+    // NOTE: bi = T(i, nt - 1)
+    for (int i = 1; i <= m; i++)
+        if (T(i, nt - 1) < -eps)
+            return SimplexStatus::Inviavel;
+
+    // simplex, limitado a SIMPLEX_MAX_ITER iteracoes
+    for (int iter = 0; iter < SIMPLEX_MAX_ITER; iter++) {
         // j_entra := coluna j em 0..nt-2 com T(0, j) mais negativo
         // NOTE: (nt-2) pq precisamos ignorar a coluna de b
         int j_entra = 0;
@@ -18,7 +27,7 @@ bool Simplex_Solve(Matriz& T, int m, int nt, std::vector<int>& base) {
 
         // se T(0, j_entra) >= -eps: encontramos o otimo
         if (T(0, j_entra) >= -eps)
-            return true;
+            return SimplexStatus::Otimo;
 
         // i_sai := linha i em 1..m, com T(i, j_entra) > eps, que tem a menor razao T(i, nt-1) / T(i, j_entra)
         int i_sai = -1;
@@ -35,7 +44,7 @@ bool Simplex_Solve(Matriz& T, int m, int nt, std::vector<int>& base) {
 
         // se nao existe i_sai, o problema eh ilimitado
         if (i_sai == -1)
-            return false;
+            return SimplexStatus::Ilimitado;
 
         // base[i_sai - 1] = j_entra
         base[i_sai - 1] = j_entra;
@@ -57,6 +66,8 @@ bool Simplex_Solve(Matriz& T, int m, int nt, std::vector<int>& base) {
                 T(r, j) -= fator * T(i_sai, j);
         }
     }
+
+    return SimplexStatus::LimiteIteracoes;
 }
 
 void Simplex_PrintOpt(const Matriz& T, int m, int n, int nt,

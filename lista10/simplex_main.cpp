@@ -23,8 +23,17 @@ int main() {
     Matriz T = Tableau_Build(A, b, c, m, n, mt, nt, base);
 
     // simplex
-    if (!Simplex_Solve(T, m, nt, base)) {
+    SimplexStatus status = Simplex_Solve(T, m, nt, base);
+    if (status == SimplexStatus::Ilimitado) {
         std::cout << "Problema ilimitado\n";
+        return 0;
+    }
+    if (status == SimplexStatus::Inviavel) {
+        std::cout << "Base inicial inviavel (algum b < 0)\n";
+        return 0;
+    }
+    if (status == SimplexStatus::LimiteIteracoes) {
+        std::cout << "Limite de iteracoes atingido\n";
         return 0;
     }
 
