@@ -39,4 +39,9 @@ bool Tableau_ParseConfig(const std::string& arquivo, int& m, int& n,
 Matriz Tableau_Build(const Matriz& A, const Matriz& b, const Matriz& c,
                      int m, int n, int& mt, int& nt, std::vector<int>& base);
 
+// Imprime o tableau T com cabecalhos: base, x1..xn, s1..sm, b
+// A linha 0 eh rotulada z; as demais, pela variavel da base
+void Tableau_Print(const Matriz& T, int m, int n, int nt,
+                   const std::vector<int>& base);
+
 #endif

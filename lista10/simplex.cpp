@@ -73,6 +73,12 @@ void Simplex_PrintOpt(const Matriz& T, int m, int n, int nt,
         x[base[i]] = T(i + 1, nt - 1);
 
     std::cout << std::fixed << std::setprecision(4);
+
+    // tableau otimo
+    std::cout << "Tableau otimo:\n";
+    Tableau_Print(T, m, n, nt, base);
+    std::cout << "\n";
+
     std::cout << "z = " << z << "\n";
     for (int j = 0; j < n; j++)
         std::cout << "x" << j + 1 << " = " << x[j] << "\n";

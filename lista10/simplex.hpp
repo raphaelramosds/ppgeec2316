@@ -9,7 +9,7 @@
 // retorna false se o problema for ilimitado
 bool Simplex_Solve(Matriz& T, int m, int nt, std::vector<int>& base);
 
-// Le a solucao do tableau otimo T e imprime os valores otimos de z e x1..xn
+// Imprime o tableau otimo T e, em seguida, os valores otimos de z e x1..xn
 void Simplex_PrintOpt(const Matriz& T, int m, int n, int nt,
                       const std::vector<int>& base);
 

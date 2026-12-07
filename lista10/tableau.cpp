@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <fstream>
 #include <functional>
+#include <iomanip>
 #include <iostream>
 
 bool Tableau_ParseConfig(const std::string& arquivo, int& m, int& n,
@@ -92,4 +93,27 @@ Matriz Tableau_Build(const Matriz& A, const Matriz& b, const Matriz& c,
     }
 
     return T;
+}
+
+void Tableau_Print(const Matriz& T, int m, int n, int nt,
+                   const std::vector<int>& base) {
+    // nome da coluna j: x1..xn, depois folgas s1..sm
+    auto nome = [n](int j) {
+        return j < n ? "x" + std::to_string(j + 1) : "s" + std::to_string(j - n + 1);
+    };
+
+    // cabecalho: base, x1..xn, s1..sm, b
+    std::cout << std::fixed << std::setprecision(4);
+    std::cout << std::setw(6) << "base";
+    for (int j = 0; j < nt - 1; j++)
+        std::cout << std::setw(10) << nome(j);
+    std::cout << std::setw(10) << "b" << "\n";
+
+    // linhas 0..m: z, depois as variaveis da base
+    for (int i = 0; i <= m; i++) {
+        std::cout << std::setw(6) << (i == 0 ? "z" : nome(base[i - 1]));
+        for (int j = 0; j < nt; j++)
+            std::cout << std::setw(10) << T(i, j);
+        std::cout << "\n";
+    }
 }

@@ -1,6 +1,5 @@
 #include <iostream>
 #include <vector>
-#include <iomanip>
 
 #include "tableau.hpp"
 
@@ -24,13 +23,7 @@ int main() {
     Matriz T = Tableau_Build(A, b, c, m, n, mt, nt, base);
 
     // imprime tableau
-    for (int i = 0; i < mt; i++) {
-        for (int j = 0; j < nt; j++) {
-            std::cout << std::setw(8) << T(i, j);
-        }
-        std::cout << "\n";
-    }
-
+    Tableau_Print(T, m, n, nt, base);
 
     return 0;
 }
