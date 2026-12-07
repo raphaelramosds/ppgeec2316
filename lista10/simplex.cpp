@@ -87,6 +87,7 @@ void Simplex_PrintOpt(const Matriz& T, int m, int n, int nt,
 
     // tableau otimo
     std::cout << "Tableau otimo:\n";
+    std::cout << "\n";
     Tableau_Print(T, m, n, nt, base);
     std::cout << "\n";
 
