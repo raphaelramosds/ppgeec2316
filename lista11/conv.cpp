@@ -48,8 +48,8 @@ bool Conv_ParseConfig(const std::string& arquivo, int& na, std::vector<double>& 
     return true;
 }
 
-std::vector<double> Conv_Direct(const std::vector<double>& a, int na,
-                                const std::vector<double>& b, int nb) {
+std::vector<double> Conv(const std::vector<double>& a, int na,
+                         const std::vector<double>& b, int nb) {
     // C tem grau (na - 1) + (nb - 1), logo na + nb - 1 coeficientes
     std::vector<double> c(na + nb - 1, 0.0);
 
@@ -99,7 +99,7 @@ std::vector<double> Conv_FFT(const std::vector<double>& a, int na,
 void Conv_Print(const std::vector<double>& c_direct,
                 const std::vector<double>& c_fft, int nc) {
     // cabecalho: k, c_k por coeficientes, c_k por FFT, |diferenca|
-    std::cout << std::setw(4) << "k"
+    std::cout << std::left << std::setw(4) << "k"
               << std::setw(14) << "direto" << std::setw(14) << "FFT"
               << std::setw(14) << "|diferenca|" << "\n";
 

@@ -17,8 +17,11 @@ int main() {
 
     // C = A * B por coeficientes (convolucao) e por ponto-valor (FFT)
     int nc = na + nb - 1;
-    std::vector<double> c_direct = Conv_Direct(a, na, b, nb);
+    std::vector<double> c_direct = Conv(a, na, b, nb);
     std::vector<double> c_fft = Conv_FFT(a, na, b, nb);
+
+    // tamanhos de a, b e c
+    std::cout << "na = " << na << "\nnb = " << nb << "\nn = " << nc << "\n\n";
 
     // imprime os dois produtos lado a lado
     Conv_Print(c_direct, c_fft, nc);

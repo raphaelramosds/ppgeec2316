@@ -22,8 +22,8 @@ bool Conv_ParseConfig(const std::string& arquivo, int& na, std::vector<double>& 
 // c_k = sum_{j=0}^{k} a_j * b_(k-j), k = 0..na+nb-2
 //
 // Retorna: os na + nb - 1 coeficientes de C, em O(na * nb)
-std::vector<double> Conv_Direct(const std::vector<double>& a, int na,
-                                const std::vector<double>& b, int nb);
+std::vector<double> Conv(const std::vector<double>& a, int na,
+                         const std::vector<double>& b, int nb);
 
 // Multiplica A e B pela representacao ponto-valor:
 //
