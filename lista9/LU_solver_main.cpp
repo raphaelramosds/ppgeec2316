@@ -1,5 +1,9 @@
 // Resolucao do sistema Ax = b por decomposicao LU
-// ./LU_solve_main.out
+// ./LU_solver_main.out
+//
+// Limitacao: sem pivoteamento, um pivo nulo (ou muito pequeno) causa divisao
+// por zero (nan) ou perda de precisao, mesmo que o sistema tenha solucao unica.
+// Alternativas: pivoteamento parcial (PA = LU, trocando tambem as linhas de b)
 
 #include "matriz.h"
 #include "read_input.h"
@@ -44,9 +48,10 @@ void LU_decompor(const Matriz &A, Matriz &L, Matriz &U, int n)
 
 int main()
 {
-    int n;
-    int i,j;
+    int n; // dimensao da matriz
+    int i, k;
     Matriz A, b, L, U, y, x;
+    double x_temp;
 
     if (!Read_input("input.cfg", n, A, b))
         return 1;
@@ -54,22 +59,35 @@ int main()
     // Decomposicao LU da matriz A
     LU_decompor(A, L, U, n);
 
-    A.disp("A");
-    b.disp("b");
-    L.disp("L");
-    U.disp("U");
-    (L * U).disp("L*U");
-
     // Ly = b (substituicao direta)
-    y.data.assign(n, 0);
-    for (i = 0; i < n; i++) {
-        for (j = 0; j < n; i++) {
-            
-        }
+    y = Matriz(n, 1);
+    for (i = 0; i < n; i++)
+    {
+        y(i, 0) = b(i, 0);
+        // inspecionar metade inferior (<) de L
+        for (k = 0; k < i; k++)
+            y(i, 0) -= L(i, k) * y(k, 0);
     }
 
     // Ux = y (substituicao reversa)
-    x.data.assign(n, 0);
+    x = Matriz(n, 1);
+    x(n - 1, 0) = y(n - 1, 0) / U(n - 1, n - 1);
+    for (i = n - 2; i >= 0; i--)
+    {
+        k = n - 1;
+        x_temp = y(i, 0);
+
+        // inspecionar metade superior (>) de U
+        while (k > i)
+        {
+            x_temp -= U(i, k) * x(k, 0);
+            k--;
+        }
+
+        x(i, 0) = x_temp / U(i, i);
+    }
+
+    x.disp("x");
 
     return 0;
 }
