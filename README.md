@@ -1,6 +1,6 @@
 # PPGEEC2316 — Análise e Projeto de Algoritmos
 
-Resoluções das listas de exercícios da disciplina, com implementações próprias e experimentos numéricos baseados no livro *Introduction to Algorithms* (Cormen et al.). As listas 1 a 3 foram feitas em Python (com notebooks Jupyter), as listas 4 a 8 em C e as listas 10 e 11 em C++.
+Resoluções das listas de exercícios da disciplina, com implementações próprias e experimentos numéricos baseados no livro *Introduction to Algorithms* (Cormen et al.). As listas 1 a 3 foram feitas em Python (com notebooks Jupyter), as listas 4 a 8 em C e as listas 9 a 11 em C++.
 
 | Lista | Questões | Tema | Linguagem |
 |-------|----------|------|-----------|
@@ -12,6 +12,7 @@ Resoluções das listas de exercícios da disciplina, com implementações próp
 | [Lista 6](#lista-6--grafos) | 16–18 | Ordenação topológica, MST (Kruskal/Prim), Dijkstra | C |
 | [Lista 7](#lista-7--paralelismo-com-openmp) | 19–21 | Paralelismo com OpenMP e análise com PaScal Analyzer | C + OpenMP |
 | [Lista 8](#lista-8--algoritmos-online-e-cache) | 22–24 | Mover para a frente, LRU × oráculo, marcação aleatória com traço de memória | C |
+| [Lista 9](#lista-9--sistemas-lineares-lu-e-lup) | 25–27 | Substituição direta e reversa, decomposição LUP, inversa de matriz | C++ |
 | [Lista 10](#lista-10--programação-linear-e-simplex) | 28–30 | Tableau, método simplex e solução do dual | C++ |
 | [Lista 11](#lista-11--dft-e-fft) | 31–33 | DFT, FFT e multiplicação de polinômios | C++ |
 
@@ -140,6 +141,24 @@ Compilação: `cd lista8 && make`. Os enunciados estão em [`lista8/README.md`](
 
 O traço é gerado com `make trace-multm N=32` (requer `valgrind`) e já está versionado em `multm_n32.data.trace`. O script `run_lru_random.sh` varia *k* e a semente e grava o resultado em `lru_random_k.csv`. As figuras `simulacao_s_l_freq.svg` e `troca_de_nos.svg` ilustram a Q22.
 
+## [![lista9](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)](lista9/) Lista 9 — Sistemas lineares, LU e LUP
+
+Compilação: `cd lista9 && make`. Os enunciados estão em [`lista9/README.md`](lista9/README.md).
+
+Os programas leem o sistema Ax = b de um arquivo `.cfg` passado como argumento (padrão: `input.cfg`). Formato: `n`, as *n* linhas de *A* e uma linha com *b*.
+
+- **Q25.** Resolução de Ax = b por decomposição *LU* (A = LU), seguida de substituição direta (Ly = b) e substituição reversa (Ux = y).
+- **Q26.** Decomposição *LUP* (PA = LU) com pivoteamento parcial: em cada coluna, o pivô é o de maior valor absoluto. Funciona para qualquer A não singular e detecta matriz singular. O arquivo `pivo_nulo.cfg` traz um sistema não singular em que a LU encontra um pivô nulo e dá `nan`, mas a LUP resolve.
+- **Q27.** Inversa de A resolvendo A x<sub>j</sub> = e<sub>j</sub> para cada coluna *j* da identidade, por LU e por LUP. O resultado é verificado com o produto A·A<sup>−1</sup>, que deve dar a identidade.
+
+| Programa | Questão | Descrição |
+|----------|---------|-----------|
+| `LU_solver_main` | Q25 | Resolve Ax = b por LU e imprime *x* |
+| `LUP_main` | Q26 | Decomposição LUP; imprime P, L, U e verifica P·A = L·U |
+| `inv_main` | Q27 | Inversa por LU e por LUP, com a verificação A·A<sup>−1</sup> = I |
+
+Biblioteca comum: `lu.cpp` (`LU_decompor`, `LU_solver`, `LUP_decompor`, `LUP_solver` e as substituições), `matriz.cpp` (classe `Matriz` e produto matricial) e `read_input.h` (leitura do `.cfg`).
+
 ## [![lista10](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)](lista10/) Lista 10 — Programação linear e simplex
 
 Compilação: `cd lista10 && make`. Os enunciados estão em [`lista10/README.md`](lista10/README.md).
@@ -184,10 +203,10 @@ make trabalhadores        # executa lista2/trabalhadores.py
 make fmm                  # executa lista3/fmm.py
 ```
 
-**C e C++ (listas 4–8, 10 e 11):**
+**C e C++ (listas 4–11):**
 
 ```bash
 cd listaN && make         # compila todos os programas da lista
-./<programa>              # nas listas 8, 10 e 11: ./<programa>.out
+./<programa>              # nas listas 8 a 11: ./<programa>.out
 make clean
 ```
