@@ -55,30 +55,18 @@ std::vector<std::complex<double>> DFT_Compute(const std::vector<double>& a, int 
 
 void DFT_Print(const std::vector<double>& a,
                const std::vector<std::complex<double>>& y, int n) {
-    const double pi = std::acos(-1.0);
+    std::cout << std::fixed << std::setprecision(4);
 
     // coeficientes do polinomio
-    std::cout << std::fixed << std::setprecision(4);
-    std::cout << "A(x) = ";
-    for (int j = 0; j < n; j++) {
-        std::cout << a[j];
-        if (j > 0)
-            std::cout << "*x^" << j;
-        if (j < n - 1)
-            std::cout << " + ";
-    }
-    std::cout << "\n\n";
+    std::cout << "a = [";
+    for (int j = 0; j < n; j++)
+        std::cout << a[j] << (j < n - 1 ? ", " : "");
+    std::cout << "]\n";
 
-    // cabecalho: k, w_n^k (re, im), y_k (re, im)
-    std::cout << std::setw(4) << "k"
-              << std::setw(12) << "Re(w^k)" << std::setw(12) << "Im(w^k)"
-              << std::setw(12) << "Re(y_k)" << std::setw(12) << "Im(y_k)" << "\n";
-
-    // linhas 0..n-1: k, w_n^k, y_k = A(w_n^k)
-    for (int k = 0; k < n; k++) {
-        std::complex<double> w = std::polar(1.0, 2.0 * pi * k / n);
-        std::cout << std::setw(4) << k
-                  << std::setw(12) << w.real() << std::setw(12) << w.imag()
-                  << std::setw(12) << y[k].real() << std::setw(12) << y[k].imag() << "\n";
-    }
+    // DFT de a
+    std::cout << "y = [";
+    for (int k = 0; k < n; k++)
+        std::cout << y[k].real() << (y[k].imag() < 0 ? " - " : " + ")
+                  << std::abs(y[k].imag()) << "i" << (k < n - 1 ? ", " : "");
+    std::cout << "]\n";
 }

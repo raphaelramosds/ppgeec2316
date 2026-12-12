@@ -24,7 +24,7 @@ bool DFT_ParseConfig(const std::string& arquivo, int& n, std::vector<double>& a)
 // Retorna: vetor y = (y0, y1, ..., yn-1) (representacao ponto-valor)
 std::vector<std::complex<double>> DFT_Compute(const std::vector<double>& a, int n);
 
-// Imprime os coeficientes a0..an-1 e, em seguida, os pares (w_n^k, y_k)
+// Imprime o vetor de coeficientes a e o vetor y (DFT de a)
 void DFT_Print(const std::vector<double>& a,
                const std::vector<std::complex<double>>& y, int n);
 
