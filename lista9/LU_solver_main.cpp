@@ -1,5 +1,5 @@
 // Resolucao do sistema Ax = b por decomposicao LU
-// ./LU_solver_main.out
+// ./LU_solver_main.out [arquivo.cfg]  (padrao: input.cfg)
 //
 // Limitacao: sem pivoteamento, um pivo nulo (ou muito pequeno) causa divisao
 // por zero (nan) ou perda de precisao, mesmo que o sistema tenha solucao unica.
@@ -8,12 +8,14 @@
 #include "lu.h"
 #include "read_input.h"
 
-int main()
+int main(int argc, char *argv[])
 {
     int n; // dimensao da matriz
     Matriz A, b, L, U, x;
 
-    if (!Read_input("input.cfg", n, A, b))
+    const char *arquivo = (argc > 1) ? argv[1] : "input.cfg";
+
+    if (!Read_input(arquivo, n, A, b))
         return 1;
 
     LU_solver(A, b, L, U, x, n);
