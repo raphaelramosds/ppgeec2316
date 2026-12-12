@@ -29,18 +29,25 @@ bool LUP_decompor(const Matriz &A, Matriz &P, Matriz &L, Matriz &U, int n)
             if (std::fabs(U(l, i)) > std::fabs(U(p, i)))
                 p = l;
 
-        // coluna sem pivo nao nulo: A singular
+        // o maior candidato a pivor eh muito proximo de zero: A singular
         if (std::fabs(U(p, i)) < LUP_EPS)
             return false;
 
-        // trocar linhas i e p (em L, so os multiplicadores ja calculados)
         if (p != i)
         {
+            // trocar linhas i e p das matrizes U e P
+            // NOTE: a troca eh feita em U (matriz A) para posicionar corretamente o pivo
+            // NOTE: a troca eh feita em P (identidade) para registrar qual troca foi feita
             for (k = 0; k < n; k++)
             {
                 std::swap(U(i, k), U(p, k));
                 std::swap(P(i, k), P(p, k));
             }
+
+            // trocar linhas i e p da matriz L
+            // NOTE: nao troca a coluna i do pivo (k=0,...,i-1)
+            // POR QUE? para manter a propriedade da matriz L (triangular com 1 na diagonal)
+            // CONSEQUENCIA: no final da decomposicao, L*U = P*A
             for (k = 0; k < i; k++)
                 std::swap(L(i, k), L(p, k));
         }
