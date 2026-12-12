@@ -145,10 +145,10 @@ O traço é gerado com `make trace-multm N=32` (requer `valgrind`) e já está v
 
 Compilação: `cd lista9 && make`. Os enunciados estão em [`lista9/README.md`](lista9/README.md).
 
-Os programas leem o sistema Ax = b de um arquivo `.cfg` passado como argumento (padrão: `input.cfg`). Formato: `n`, as *n* linhas de *A* e uma linha com *b*.
+Os programas leem o sistema Ax = b de um arquivo `.cfg` passado como argumento (padrão: `exemplo_pivot_nao_nulo.cfg`). Formato: `n`, as *n* linhas de *A* e uma linha com *b*.
 
 - **Q25.** Resolução de Ax = b por decomposição *LU* (A = LU), seguida de substituição direta (Ly = b) e substituição reversa (Ux = y).
-- **Q26.** Decomposição *LUP* (PA = LU) com pivoteamento parcial: em cada coluna, o pivô é o de maior valor absoluto. Funciona para qualquer A não singular e detecta matriz singular. O arquivo `pivo_nulo.cfg` traz um sistema não singular em que a LU encontra um pivô nulo e dá `nan`, mas a LUP resolve.
+- **Q26.** Decomposição *LUP* (PA = LU) com pivoteamento parcial: em cada coluna, o pivô é o de maior valor absoluto. Funciona para qualquer A não singular e detecta matriz singular. O arquivo `exemplo_pivot_nulo.cfg` traz um sistema não singular em que a LU encontra um pivô nulo e dá `nan`, mas a LUP resolve.
 - **Q27.** Inversa de A resolvendo A x<sub>j</sub> = e<sub>j</sub> para cada coluna *j* da identidade, por LU e por LUP. O resultado é verificado com o produto A·A<sup>−1</sup>, que deve dar a identidade.
 
 | Programa | Questão | Descrição |

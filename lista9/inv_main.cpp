@@ -1,5 +1,5 @@
 // Inversa de A por decomposicao LU e LUP
-// ./inv_main.out [arquivo.cfg]  (padrao: input.cfg)
+// ./inv_main.out [arquivo.cfg]  (padrao: exemplo_pivot_nao_nulo.cfg)
 
 #include <iostream>
 
@@ -62,7 +62,7 @@ int main(int argc, char *argv[])
     Matriz A, b, Ainv;
 
     // b e lido mas nao usado
-    const char *arquivo = (argc > 1) ? argv[1] : "input.cfg";
+    const char *arquivo = (argc > 1) ? argv[1] : "exemplo_pivot_nao_nulo.cfg";
 
     if (!Read_input(arquivo, n, A, b))
         return 1;

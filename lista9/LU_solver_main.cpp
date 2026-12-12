@@ -1,5 +1,5 @@
 // Resolucao do sistema Ax = b por decomposicao LU
-// ./LU_solver_main.out [arquivo.cfg]  (padrao: input.cfg)
+// ./LU_solver_main.out [arquivo.cfg]  (padrao: exemplo_pivot_nao_nulo.cfg)
 //
 // Limitacao: sem pivoteamento, um pivo nulo (ou muito pequeno) causa divisao
 // por zero (nan) ou perda de precisao, mesmo que o sistema tenha solucao unica.
@@ -13,7 +13,7 @@ int main(int argc, char *argv[])
     int n; // dimensao da matriz
     Matriz A, b, L, U, x;
 
-    const char *arquivo = (argc > 1) ? argv[1] : "input.cfg";
+    const char *arquivo = (argc > 1) ? argv[1] : "exemplo_pivot_nao_nulo.cfg";
 
     if (!Read_input(arquivo, n, A, b))
         return 1;

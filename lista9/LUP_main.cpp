@@ -1,5 +1,5 @@
 // Decomposicao LUP de A (PA = LU)
-// ./LUP_main.out [arquivo.cfg]  (padrao: input.cfg)
+// ./LUP_main.out [arquivo.cfg]  (padrao: exemplo_pivot_nao_nulo.cfg)
 //
 // O pivoteamento parcial escolhe, em cada coluna, o maior |pivo|.
 // Funciona para qualquer A nao singular e reduz o erro de arredondamento.
@@ -14,7 +14,7 @@ int main(int argc, char *argv[])
     int n; // dimensao da matriz
     Matriz A, b, P, L, U;
 
-    const char *arquivo = (argc > 1) ? argv[1] : "input.cfg";
+    const char *arquivo = (argc > 1) ? argv[1] : "exemplo_pivot_nao_nulo.cfg";
 
     // b e lido mas nao usado
     if (!Read_input(arquivo, n, A, b))
