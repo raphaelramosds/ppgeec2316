@@ -6,7 +6,7 @@
 
 #include <iostream>
 
-#include "lu.h"
+#include "lup.h"
 #include "read_input.h"
 
 int main(int argc, char *argv[])
@@ -19,6 +19,8 @@ int main(int argc, char *argv[])
     // b e lido mas nao usado
     if (!Read_input(arquivo, n, A, b))
         return 1;
+
+    A.disp("A");
 
     if (!LUP_decompor(A, P, L, U, n))
     {

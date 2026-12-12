@@ -157,7 +157,7 @@ Os programas leem o sistema Ax = b de um arquivo `.cfg` passado como argumento (
 | `LUP_main` | Q26 | Decomposição LUP; imprime P, L, U e verifica P·A = L·U |
 | `inv_main` | Q27 | Inversa por LU e por LUP, com a verificação A·A<sup>−1</sup> = I |
 
-Biblioteca comum: `lu.cpp` (`LU_decompor`, `LU_solver`, `LUP_decompor`, `LUP_solver` e as substituições), `matriz.cpp` (classe `Matriz` e produto matricial) e `read_input.h` (leitura do `.cfg`).
+Biblioteca comum: `lu.cpp` (`LU_decompor`, `LU_solver`, eliminação de Gauss e as substituições), `lup.cpp` (`LUP_decompor` e `LUP_solver`, que reutilizam `lu.h`), `matriz.cpp` (classe `Matriz` e produto matricial) e `read_input.h` (leitura do `.cfg`).
 
 ## [![lista10](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)](lista10/) Lista 10 — Programação linear e simplex
 

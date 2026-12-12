@@ -3,7 +3,7 @@
 
 #include <iostream>
 
-#include "lu.h"
+#include "lup.h"
 #include "read_input.h"
 
 // Inversa de A: resolve A x_j = e_j para cada coluna j (LU)
