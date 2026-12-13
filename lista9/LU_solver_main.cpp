@@ -18,6 +18,9 @@ int main(int argc, char *argv[])
     if (!Read_input(arquivo, n, A, b))
         return 1;
 
+    A.disp("A");
+    b.disp("b");
+
     LU_solver(A, b, L, U, x, n);
 
     x.disp("x");
