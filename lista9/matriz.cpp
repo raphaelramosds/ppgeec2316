@@ -34,7 +34,7 @@ void Matriz::disp(const std::string &nome) const
     for (i = 0; i < L; i++)
     {
         for (j = 0; j < C; j++)
-            std::cout << std::setw(9) << (*this)(i, j);
+            std::cout << " " << std::setw(12) << (*this)(i, j); // espaco evita colar numeros longos
         std::cout << "\n";
     }
 }
